@@ -412,16 +412,16 @@ NODE_ENV="production"
 </html># Recipe API Backend Design Document
 
 ## Table of Contents
-- [[Overview](https://github.com/Little-Friendly/CookMate/wiki/_new#overview)](#overview)
-- [[Architecture](https://github.com/Little-Friendly/CookMate/wiki/_new#architecture)](#architecture)
-- [[Database Design](https://github.com/Little-Friendly/CookMate/wiki/_new#database-design)](#database-design)
-- [[Authentication System](https://github.com/Little-Friendly/CookMate/wiki/_new#authentication-system)](#authentication-system)
-- [[API Endpoints](https://github.com/Little-Friendly/CookMate/wiki/_new#api-endpoints)](#api-endpoints)
-- [[Middleware Layer](https://github.com/Little-Friendly/CookMate/wiki/_new#middleware-layer)](#middleware-layer)
-- [[Error Handling](https://github.com/Little-Friendly/CookMate/wiki/_new#error-handling)](#error-handling)
-- [[Security Considerations](https://github.com/Little-Friendly/CookMate/wiki/_new#security-considerations)](#security-considerations)
-- [[Performance Optimizations](https://github.com/Little-Friendly/CookMate/wiki/_new#performance-optimizations)](#performance-optimizations)
-- [[Deployment Configuration](https://github.com/Little-Friendly/CookMate/wiki/_new#deployment-configuration)](#deployment-configuration)
+- [[Overview](https://github.com/Little-Friendly/CookMate/wiki/Recipe-API-Backend-Design-Document/_edit#overview)](#overview)
+- [[Architecture](https://github.com/Little-Friendly/CookMate/wiki/Recipe-API-Backend-Design-Document/_edit#architecture)](#architecture)
+- [[Database Design](https://github.com/Little-Friendly/CookMate/wiki/Recipe-API-Backend-Design-Document/_edit#database-design)](#database-design)
+- [[Authentication System](https://github.com/Little-Friendly/CookMate/wiki/Recipe-API-Backend-Design-Document/_edit#authentication-system)](#authentication-system)
+- [[API Endpoints](https://github.com/Little-Friendly/CookMate/wiki/Recipe-API-Backend-Design-Document/_edit#api-endpoints)](#api-endpoints)
+- [[Middleware Layer](https://github.com/Little-Friendly/CookMate/wiki/Recipe-API-Backend-Design-Document/_edit#middleware-layer)](#middleware-layer)
+- [[Error Handling](https://github.com/Little-Friendly/CookMate/wiki/Recipe-API-Backend-Design-Document/_edit#error-handling)](#error-handling)
+- [[Security Considerations](https://github.com/Little-Friendly/CookMate/wiki/Recipe-API-Backend-Design-Document/_edit#security-considerations)](#security-considerations)
+- [[Performance Optimizations](https://github.com/Little-Friendly/CookMate/wiki/Recipe-API-Backend-Design-Document/_edit#performance-optimizations)](#performance-optimizations)
+- [[Deployment Configuration](https://github.com/Little-Friendly/CookMate/wiki/Recipe-API-Backend-Design-Document/_edit#deployment-configuration)](#deployment-configuration)
 
 ## Overview
 
